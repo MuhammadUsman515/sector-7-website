@@ -1,5 +1,6 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import LogoStrip from './components/LogoStrip'
 import About from './components/About'
 import Services from './components/Services'
 import Process from './components/Process'
@@ -15,6 +16,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <LogoStrip />
         <About />
         <Services />
         <Process />

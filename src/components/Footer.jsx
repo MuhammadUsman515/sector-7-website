@@ -1,5 +1,6 @@
 import { Hexagon, X } from 'lucide-react'
 import { FacebookIcon, InstagramIcon, LinkedinIcon } from './icons/SocialIcons'
+import SectorMark from './SectorMark'
 
 const NAV = [
   { href: '#about', label: 'About' },
@@ -27,8 +28,9 @@ const SOCIALS = [
 
 export default function Footer() {
   return (
-    <footer className="bg-ink-950">
-      <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
+    <footer className="bg-grain relative overflow-hidden bg-ink-950">
+      <SectorMark className="pointer-events-none absolute -bottom-32 -right-32 h-96 w-96 text-white/[0.04]" />
+      <div className="relative mx-auto max-w-7xl px-6 py-16 lg:px-8">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <a href="#home" className="flex items-center gap-2.5 font-display text-lg font-extrabold text-white">

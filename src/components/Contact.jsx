@@ -38,10 +38,12 @@ export default function Contact() {
     <section id="contact" className="bg-ink-50/60 py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <span className="text-sm font-semibold uppercase tracking-wider text-brand-600">
+          <span className="mx-auto flex w-fit items-center gap-2 text-sm font-semibold uppercase tracking-wider text-brand-600">
+            <span className="h-px w-6 bg-brand-500" />
             Get In Touch
+            <span className="h-px w-6 bg-brand-500" />
           </span>
-          <h2 className="mt-3 font-display text-3xl font-extrabold text-ink-900 sm:text-4xl">
+          <h2 className="mt-4 text-balance font-display text-3xl font-extrabold text-ink-900 sm:text-4xl lg:text-5xl">
             Tell Us About Your Event
           </h2>
           <p className="mt-4 text-lg text-ink-500">

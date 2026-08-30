@@ -30,10 +30,11 @@ export default function About() {
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="grid gap-16 lg:grid-cols-2 lg:gap-24">
           <Reveal>
-            <span className="text-sm font-semibold uppercase tracking-wider text-brand-600">
+            <span className="flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-brand-600">
+              <span className="h-px w-6 bg-brand-500" />
               About Sector 7
             </span>
-            <h2 className="mt-3 font-display text-3xl font-extrabold text-ink-900 sm:text-4xl">
+            <h2 className="mt-4 text-balance font-display text-3xl font-extrabold text-ink-900 sm:text-4xl lg:text-5xl">
               One Team, Every Discipline an Event Needs
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-ink-500">
